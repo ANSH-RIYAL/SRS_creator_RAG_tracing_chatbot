@@ -1,0 +1,45 @@
+FitPulse App - Notes After Initial Review
+Jake Morrison, April 8, 2025
+
+Just reviewed Lauren's doc and emails. This is refreshingly straightforward — clean scope, no weird requirements, realistic expectations. Makes a change from some of the projects I've seen.
+
+Main things:
+- Local-only app (no cloud, no accounts). Makes it simpler. SQLite will work fine.
+- Manual workout logging (exercise, sets, reps, weight, date). Standard stuff.
+- Progress charts (weight over time, volume, maybe body stats). Victory Native or Recharts should handle this.
+- Weekly summaries (in-app, not email). Just calculate and display stats.
+- Export (CSV, PDF, maybe JSON). react-native-fs or similar.
+
+No scope creep so far. She's been clear about what she wants and hasn't been adding random stuff. Budget $4,500, timeline 6-8 weeks — both reasonable for this scope.
+
+Technical approach:
+- React Native with Expo (she mentioned React Native, Expo makes deployment easier)
+- SQLite for local storage (expo-sqlite)
+- Victory Native or Recharts for charts (need to check which works better with Expo)
+- react-native-pdf or similar for PDF export
+- Dark/light theme (React Native's Appearance API)
+
+She mentioned "Strong" and "Simple Workout Log" as design references. Both are pretty minimalist black/white designs. That should be straightforward to replicate.
+
+Nice-to-haves she mentioned:
+- Workout templates (save routines). This is actually pretty easy — just save workout structures and let users reuse them. Can probably fit this in.
+- Manual backup/restore. JSON export/import. Also straightforward.
+
+I should clarify:
+- Does she want predefined exercise lists, or free text entry? Free text is simpler but less structured. Predefined lists are more work but better UX. I'll ask on the call.
+- For body stats — how many fields? Just weight, waist, arms? Or more? Need to confirm.
+- Charts — which specific charts are most important? Weight over time seems key, but what about volume? Need to prioritize.
+
+Timeline breakdown:
+- Weeks 1-2: Setup, navigation, UI skeleton (theme toggle, basic screens)
+- Weeks 3-4: Core functionality (workout logging, SQLite setup, data entry forms)
+- Weeks 5-6: Charts and summaries (chart libraries, calculations, weekly summary logic)
+- Weeks 7-8: Export features, polish, testing
+
+Budget feels right at $4,500. Not too tight, not loose. Clean scope.
+
+One thing — she asked about app store submission timing. Should mention that's separate from development (can take 1-2 weeks for Apple, faster for Google). Also updates require resubmission but that's standard.
+
+Overall this seems very doable. No red flags, good scope discipline so far. Looking forward to the call to nail down the few remaining details.
+
+

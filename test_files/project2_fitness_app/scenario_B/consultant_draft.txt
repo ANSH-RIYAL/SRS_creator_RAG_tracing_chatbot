@@ -1,0 +1,66 @@
+LiftTrack App - Notes After Scope Discussion
+Jake Morrison, April 15, 2025
+
+Went through Rajiv's doc and all the emails. Started pretty clean but there's been some feature additions. Manageable, but need to document what's actually in scope.
+
+Original: Workout logging, basic charts, body measurements, maybe routine planner. Budget $5,500.
+
+What got added:
+- Photo tracking (workout-linked photos + general progress gallery)
+- Rest timer (countdown between sets)
+- Advanced charts (volume trends, PR tracking, strength curves)
+- Firebase-ready architecture (for future cloud backup)
+
+Photo tracking - adds complexity. Need to handle:
+- Image picker integration (expo-image-picker or similar)
+- Local storage for images (device storage or app bundle)
+- Permissions (camera/photo library access)
+- Linking photos to workouts vs. standalone gallery
+- Image compression/optimization (can't store full-res or app gets huge)
+
+This increases bundle size and adds permission complexity, but it's doable. Not a deal-breaker.
+
+Rest timer - actually pretty straightforward. Just a countdown timer component. Easy addition.
+
+Advanced charts - volume, PRs, strength curves. Chart libraries handle this well (Victory Native, Recharts). Just need to calculate the right data points. More chart types = more calculations, but not a huge lift.
+
+Routine planner - templates + scheduling. Need to think about data model:
+- Workout template (list of exercises with placeholder values)
+- Scheduled routine (template + date)
+- Calendar view showing scheduled workouts
+
+This is a bit more complex than just "save workout" but still manageable.
+
+Firebase-ready architecture - Rajiv wants manual export now, but architecture should support cloud sync later. That means:
+- Modular data layer (abstract away storage)
+- Export/import formats that can sync to Firestore later
+- No hard dependencies that block cloud migration
+
+Good architecture anyway, just means more planning upfront.
+
+Timeline breakdown:
+- Weeks 1-2: Setup, navigation, UI skeleton, theme
+- Weeks 3-5: Core functionality (workout logging, SQLite, data models)
+- Weeks 6-7: Features (photos, rest timer, routine planner)
+- Weeks 8-9: Charts (advanced types, PR tracking)
+- Week 10: Export, polish, testing
+
+Budget: $6,000 (stretched from $5,500). Breakdown:
+- Core app (logging, charts, measurements): ~$4,000
+- Photo tracking: ~$800
+- Routine planner: ~$600
+- Rest timer + advanced charts: ~$400
+- Export + architecture prep: ~$200
+
+Photo storage is the main concern. Need to clarify with Rajiv:
+- How many photos per workout? Unlimited could be storage issue
+- Max photo size? Should I compress/limit?
+- How long to keep photos? Forever or cleanup old ones?
+
+Also should clarify:
+- Routine scheduling - full calendar view or just "next workout is X routine"?
+- PR tracking - automatically detect when user beats previous best, or manual flag?
+
+Overall scope feels doable in 8-10 weeks for $6k. Not too tight, but need to stay disciplined. Rajiv seems flexible which is good, but I should set clear boundaries to prevent further additions.
+
+

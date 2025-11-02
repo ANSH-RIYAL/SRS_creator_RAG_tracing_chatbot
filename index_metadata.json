@@ -1,0 +1,9 @@
+{
+  "config": {
+    "dimensions": 768,
+    "distanceMeasureType": "DOT_PRODUCT_DISTANCE",
+    "algorithmConfig": {
+      "bruteForceConfig": {}
+    }
+  }
+}

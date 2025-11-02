@@ -1,0 +1,18 @@
+**Freelancer Clarifications - Dictation Notes**
+**Project:** BodySyncAI Fitness App MVP
+**Date:** April 20, 2025
+**Consultant:** Jake Morrison
+
+---
+
+**Clarification Note 1:**
+
+Wearable integration and AI module are both being deferred to Phase 2 in the formal scope. The MVP will have Fitbit integration (which is still significant work) and mock AI summaries (rule-based, not real LLM). Need to make sure the document clearly shows this distinction. Real AI with LLM + full wearable support (multiple platforms) is Phase 2, estimated $4,500-6,000 additional.
+
+---
+
+**Clarification Note 2:**
+
+I'll send a timeline revision and cost breakdown after our call on Monday. This project is already pushing budget and timeline limits. If she comes back with more requests or wants to stay at $7k, I'll need to push back hard. The Fitbit integration alone is probably worth $2,500, and that's just ONE platform. Realistic or we'll end up cutting corners badly.
+
+

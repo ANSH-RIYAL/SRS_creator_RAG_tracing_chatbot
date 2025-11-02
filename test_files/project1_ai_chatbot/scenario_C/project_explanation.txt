@@ -1,0 +1,130 @@
+**Customer Support & CRM Automation — Project Overview**
+
+**Written by:** Dana Ruiz, Founder
+**Date:** March 24, 2025
+**Project:** Comprehensive Customer Support Automation System
+
+We run a subscription box service for eco-friendly products called EcoBox. We have about 2,500 active subscribers right now, and we're growing fast — probably hit 3,500 by end of quarter if trends continue.
+
+Initially, I wanted a chatbot for basic inquiries, but the more I think about it, the more I realize we need a more integrated system. Right now, everything is siloed: customer emails in Gmail, order data in Shopify, subscription management in a separate tool, customer notes in spreadsheets. It's a mess, and we're not giving good service because we can't see the full picture of each customer.
+
+**High-Level Goals:**
+
+1. **Chatbot for Customer Inquiries**
+   - Answer FAQ questions automatically (shipping, products, subscription management)
+   - Help customers look up their orders and subscription status
+   - Provide product information (what's in this month's box, past boxes, etc.)
+   - Hand off to human agents when needed
+
+2. **Centralized CRM System**
+   - Store all customer interactions in one place (chats, emails, support tickets)
+   - Link interactions to customer profiles and purchase history
+   - Track customer journey (when they subscribed, what boxes they've received, issues they've had)
+   - Store notes about customers (preferences, problems, special requests)
+
+3. **Analytics Dashboard**
+   - Real-time view of what's happening (daily chats, satisfaction scores, etc.)
+   - Visual charts showing trends over time
+   - Key metrics: resolution times, common issues, customer satisfaction
+   - Insights into what customers are asking about most
+
+4. **Email Automation**
+   - Send follow-up emails after chat interactions (if issue not resolved, satisfaction survey, etc.)
+   - Trigger-based emails (new subscriber welcome, subscription renewal reminders, etc.)
+   - Personalized emails based on customer history
+
+**Detailed Requirements:**
+
+**Chatbot Requirements:**
+- Integrate on our website (we're on Shopify)
+- Handle common questions:
+  - Order status ("where's my box?", "when will it arrive?")
+  - Subscription management ("can I skip a month?", "how do I cancel?", "can I change my plan?")
+  - Product questions ("what's in this month's box?", "what ingredients are used?", "are products vegan/cruelty-free?")
+  - Shipping and delivery ("how long does shipping take?", "can I track my box?")
+  - Billing questions ("when will I be charged?", "can I update my payment method?")
+- Pull real-time data from Shopify (order status, subscription status, customer info)
+- Escalate to human agent when bot can't handle (with context about the conversation)
+- Friendly, helpful tone (eco-friendly, wellness-focused brand voice)
+
+**CRM Requirements:**
+- Store all chat conversations with timestamps
+- Link conversations to customer profiles (email, customer ID)
+- Store customer purchase history (which boxes they've received, when)
+- Track customer preferences (noted preferences, complaints, special requests)
+- Searchable/filterable (find all chats about billing issues, find customer's full interaction history)
+- Export capability (CSV export for reporting)
+- Integration with Shopify customer data (sync customer profiles)
+
+**Analytics Dashboard Requirements:**
+- Real-time or near-real-time updates (refresh every few minutes, not daily)
+- Key charts and visualizations:
+  - Daily/weekly chat volume (line chart over time)
+  - Top 10 FAQ topics (bar chart or pie chart)
+  - Resolution rates (% resolved by bot vs. escalated)
+  - Customer satisfaction trends (if we collect satisfaction scores)
+  - Chat response times (average, median)
+  - Peak hours (when are customers chatting most?)
+- Filterable by date range
+- Export reports (PDF or Excel)
+
+**Email Automation Requirements:**
+- Trigger emails based on chat interactions:
+  - If customer asks about issue but doesn't resolve → follow-up email offering help
+  - After chat ends → satisfaction survey email
+  - If bot escalates → notification email to support team + acknowledgment to customer
+- Trigger emails based on subscription events:
+  - New subscriber welcome (with info about first box)
+  - Subscription renewal reminder (7 days before renewal)
+  - Payment failure notification
+- Template system (we should be able to customize email templates)
+- Integration with email service (SendGrid, Mailchimp, or similar)
+
+**Integration Requirements:**
+- Must work with Shopify (pull customer data, order data, subscription data)
+- Must integrate with Mailchimp if possible (we use it for marketing emails)
+- Should integrate with our subscription management tool (we use ReCharge, but might switch)
+- Open to recommendations on email service integration
+
+**Technical Preferences:**
+- Web-based dashboard (accessible from anywhere, no desktop app)
+- Mobile-friendly dashboard (we check on phones sometimes)
+- Secure (customer data protection, encrypted storage)
+- Fast and reliable (can't have downtime during busy periods)
+
+**What We DON'T Want:**
+- Disconnected tools (can't have chatbot separate from CRM, etc.)
+- Expensive monthly subscriptions (would prefer one-time build cost, then smaller maintenance)
+- Overly complicated (we're not super technical, needs to be intuitive)
+
+**Success Metrics:**
+- Reduce manual customer service time by at least 60%
+- Improve customer satisfaction (faster response times, better answers)
+- Better visibility into customer issues (so we can fix root causes)
+- Automate at least 70% of routine inquiries
+
+**Budget & Timeline:**
+- Budget: Around $5,000 (can stretch a bit if needed, but not much)
+- Timeline: Hoping this can be done within 6 weeks, but flexible if needed
+- We're open to phased approach (MVP first, then enhancements) if that helps with budget/timeline
+
+**Questions for Ryan:**
+- What's the best architecture for this? Should it all be one system, or multiple integrated tools?
+- Can we use existing tools (like HubSpot or Intercom) or do we need custom build?
+- How much maintenance will this need after launch?
+- Can we update chatbot responses ourselves after launch?
+- What happens if something breaks? Do you provide support?
+
+**Additional Context:**
+We're a startup, so budget is tight, but we need this to scale with us. We're expecting to grow to 5,000+ subscribers in the next year, so the system needs to handle that volume.
+
+Also, our product catalog changes monthly (each box has different products), so the chatbot needs to stay current with what's in each box. Not sure if that's automatic if it pulls from Shopify, or if we need to update it manually.
+
+Finally, we're planning to expand internationally soon (Canada, UK), so the system should ideally support that (different shipping policies, currencies, etc.) even if we don't implement it in MVP.
+
+Let me know if you need any clarification or additional information!
+
+— Dana Ruiz
+Founder, EcoBox Subscription Service
+
+

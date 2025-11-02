@@ -1,0 +1,93 @@
+**Email Exchange - FitPulse Fitness Tracking App Project**
+
+===========================================
+**Email 1 – Freelancer → Client (Initial Pitch)**
+===========================================
+Date: April 5, 2025, 1:47 PM
+From: Jake Morrison <jake.morrison@mobile.dev>
+To: Lauren Mitchell <lauren@fitpulse.app>
+Subject: Proposal: MVP Build for Fitness Tracking App
+
+Hi Lauren,
+
+Saw your post on IndieHackers about looking for a developer to help you create an MVP for a fitness tracking app aimed at gym-goers who prefer privacy over social media integrations. The concept sounds really solid — I get the appeal. There's definitely a market for fitness apps that aren't Instagram-linked everything.
+
+I've built two similar MVPs in the past (React Native + Expo stack, both launched to app stores). I typically work with early-stage founders and can deliver a production-ready test build in about 6–8 weeks depending on scope.
+
+To align properly, could you send me your notes or draft requirements document? I'll review and prepare an initial technical roadmap and cost breakdown before we schedule a call.
+
+Looking forward to learning more about FitPulse!
+
+Cheers,
+Jake Morrison
+Mobile App Developer | React Native Specialist
+jake.morrison@mobile.dev
+(512) 555-2234
+
+===========================================
+**Email 2 – Client → Freelancer**
+===========================================
+Date: April 6, 2025, 9:32 AM
+From: Lauren Mitchell <lauren@fitpulse.app>
+To: Jake Morrison <jake.morrison@mobile.dev>
+Subject: Re: Proposal: MVP Build for Fitness Tracking App
+
+Hey Jake,
+
+Thanks for reaching out! Yes, I've actually written down what I want in a simple doc — attaching it here as `project_explanation.txt`. I'm not super technical, so some things might not be described perfectly, but hopefully it gives you a sense of what I'm aiming for.
+
+The idea is pretty straightforward: a simple tracker that *doesn't* need heavy cloud syncing yet. I'm mostly interested in letting users log workouts manually, track progress over time (weights, sets, reps, body stats), and maybe generate some basic weekly summaries. I work out 4-5 times a week and currently use a notebook, but I'd love something digital that I can actually stick with.
+
+Budget-wise, I've set aside around $4,500 for the MVP build. I'm flexible if we need a bit more depending on features, but that's my starting point.
+
+Let me know what you think after you've reviewed the doc!
+
+Best,
+Lauren Mitchell
+Founder | FitPulse
+lauren@fitpulse.app
+(617) 555-8891
+
+===========================================
+**Email 3 – Freelancer → Client**
+===========================================
+Date: April 7, 2025, 10:18 AM
+From: Jake Morrison <jake.morrison@mobile.dev>
+To: Lauren Mitchell <lauren@fitpulse.app>
+Subject: Re: MVP Scope Review + Clarification Call
+
+Hi Lauren,
+
+Got your doc — thanks for sending it! It's really helpful and gives me a clear picture. I like that you've kept the scope focused; that'll make this much more manageable.
+
+I'll prepare a concise requirements draft to review during our call. Just a couple of quick clarification points beforehand:
+
+1. **Account/Login:** Do you want user accounts with login at this stage, or just local-only app data? I'm assuming local-only based on your note about no cloud syncing, but want to confirm.
+
+2. **Analytics/Dashboard:** You mentioned weekly summaries — would you prefer those calculated and displayed locally in the app, or are you thinking something more like email summaries? Or both?
+
+Let's schedule a quick 30-minute call — tomorrow or Thursday afternoon works for me. What's your availability?
+
+Best,
+Jake
+
+===========================================
+**Email 4 – Client → Freelancer**
+===========================================
+Date: April 7, 2025, 2:15 PM
+From: Lauren Mitchell <lauren@fitpulse.app>
+To: Jake Morrison <jake.morrison@mobile.dev>
+Subject: Re: MVP Scope Review + Clarification Call
+
+Hi Jake,
+
+Local data only is fine for now — no accounts or login needed. Just keep everything on the device.
+
+For the summaries, local in-app display is perfect. I don't need email summaries or anything external. Just show me the stats in the app so I can see my progress.
+
+Let's do tomorrow at 3 PM EST if that works for you. I'll send a calendar invite.
+
+Thanks,
+Lauren
+
+

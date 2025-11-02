@@ -1,0 +1,18 @@
+**Freelancer Clarifications - Dictation Notes**
+**Project:** UrbanLeaf AI Chatbot MVP
+**Date:** March 15, 2025
+**Consultant:** Ryan Chen
+
+---
+
+**Clarification Note 1:**
+
+Assuming we'll train the base responses using a lightweight LLM wrapper rather than going full OpenAI API route. I'm thinking DeepSeek small model or similar — better cost efficiency for this use case, and honestly the responses don't need to be super sophisticated. The main thing is accuracy and staying on-brand. We'll add a rule-based fallback layer for missed intents, so if the LLM doesn't catch something obvious like "where's my order", we can still handle it programmatically. This hybrid approach should work well and keep costs down. Client seems budget-conscious, so this matters.
+
+---
+
+**Clarification Note 2:**
+
+I'll treat the Shopify API read access as a separate config file, stored securely. The client mentioned she can give staff credentials, but I'm not sure she realizes how authentication cycles work with API tokens — you need OAuth app setup, refresh tokens, the whole flow. I should document this in the SRS, but also I'll need to walk her through the setup process during development. She said she's never used the API before, so there might be some hand-holding needed. The document needs to reflect this dependency clearly, because if we can't get API access sorted, the order lookup feature is dead in the water.
+
+

@@ -1,0 +1,37 @@
+UrbanLeaf Chatbot - My Notes After Initial Review
+Ryan Chen, March 15, 2025
+
+Okay so I've reviewed Sara's document and emails. This is actually pretty clean scope-wise. She's clear about what she wants and hasn't been adding random stuff, which is refreshing.
+
+Main things I'm understanding:
+- She's spending 2-3 hours/day on chat right now, wants to get down to 30 min/day. That's doable if we can handle 70-80% of inquiries automatically.
+- Widget on product pages, bottom-right corner. Standard setup, nothing fancy.
+- Needs to handle order lookups (email or order number), product search (keyword-based), and policy questions (shipping, returns).
+- Tone should be friendly/natural, not robotic. She's a small business, wants it to feel personal.
+
+Technical stuff:
+- Shopify integration - she can give staff credentials. I'll need to set up API access properly though, she hasn't done this before. OAuth flow, read-only access, all that. Need to make sure she understands what credentials we need.
+- Order lookup via Shopify API should be straightforward. Just need email or order number matching.
+- Product search - can pull from Shopify catalog API, do keyword matching. She has ~150 products, nothing crazy.
+- Daily email reports - send to her email with summaries. Simple enough.
+
+Scope looks solid. No red flags. Budget $2k-3k, timeline 3-4 weeks - that's reasonable for MVP. She's not asking for anything wild.
+
+One thing - she mentioned fallback should email her. That's fine, but I should probably set up a proper escalation flow. Maybe "connecting you with someone" message + email notification. I'll clarify on the call.
+
+She wants it simple (no upselling, just FAQs), which is good. Keeps scope tight.
+
+For the LLM, I'm thinking lightweight model rather than full OpenAI. Cost efficiency matters here, and responses don't need to be super sophisticated. Accuracy > fancy. Probably use DeepSeek or similar, with rule-based fallback for obvious intents like "where's my order".
+
+I'll need her to provide:
+- Shopify staff credentials (temp is fine)
+- Store policies document (for shipping, returns - so I have the exact wording)
+- Maybe a few sample questions she gets frequently, for training/validation
+
+Timeline: 3-4 weeks works. Week 1: setup + integration. Week 2: core dev. Week 3: testing + tuning. Week 4: deploy + train.
+
+Budget: $2,500 feels right for this scope. Clean, focused, no weird edge cases.
+
+I should make sure the document captures all this clearly so the platform can generate a proper SRS.
+
+

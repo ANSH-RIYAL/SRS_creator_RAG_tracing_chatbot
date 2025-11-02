@@ -1,0 +1,18 @@
+**Freelancer Clarifications - Dictation Notes**
+**Project:** LiftTrack Fitness App MVP
+**Date:** April 15, 2025
+**Consultant:** Jake Morrison
+
+---
+
+**Clarification Note 1:**
+
+Need to decide on image storage approach - Expo MediaLibrary vs react-native-fs. MediaLibrary is simpler but has some limitations. react-native-fs gives more control. I'll check which works better for this use case. Also need to implement image compression so the app doesn't balloon in size. Client doesn't realize how quickly photos can add up in storage.
+
+---
+
+**Clarification Note 2:**
+
+Added "budget flexibility" note - Rajiv can stretch to $6k and seems open. Need to document what's included vs. what would be additional cost. Like if he wants nutrition logging or automatic cloud sync later, that's extra. The Firebase-ready architecture is about future-proofing, not building cloud features now.
+
+

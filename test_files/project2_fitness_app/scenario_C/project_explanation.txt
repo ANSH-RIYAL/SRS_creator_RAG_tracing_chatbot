@@ -1,0 +1,99 @@
+**BodySyncAI — Founder's Vision**
+
+**Written by:** Dana Ruiz, Founder
+**Date:** April 12, 2025
+**Project:** AI-Powered Fitness Tracking App with Wearable Integration
+
+The vision for BodySyncAI is a fitness app that connects with wearables (Fitbit, Garmin, Apple Watch) and uses AI to analyze workouts, sleep, and nutrition data to give users smart, personalized daily advice and recommendations.
+
+This is different from other fitness apps because:
+- It automatically pulls data from wearables (no manual entry needed)
+- Uses AI to analyze patterns and provide insights
+- Gives proactive recommendations based on data
+- Tracks everything holistically (workouts, sleep, nutrition, recovery)
+
+**Ideal Features (Full Vision):**
+
+1. **Wearable Device Sync:**
+   - Connect to Fitbit, Apple Watch, Garmin
+   - Automatic sync of:
+     - Steps, distance, calories
+     - Heart rate (resting, active, during workouts)
+     - Sleep data (duration, quality, stages)
+     - Workout sessions (automatically detected by wearable)
+     - Activity level throughout the day
+
+2. **Smart AI Recommendations:**
+   - Daily summaries like "You've been working out consistently, but your sleep quality dropped this week. Try going to bed 30 minutes earlier."
+   - Workout suggestions based on past performance ("You usually lift 3x per week, but you've only done 1 this week. Here's a quick 30-minute routine.")
+   - Recovery insights ("Your resting heart rate is elevated, maybe take a rest day")
+   - Nutrition recommendations based on activity level
+
+3. **Nutrition Log Integration:**
+   - Allow users to log meals (or connect to nutrition apps)
+   - Track macros (protein, carbs, fats)
+   - Correlate nutrition with workout performance
+   - Suggest meal timing based on workout schedule
+
+4. **Custom Routines + Goals:**
+   - Users can create workout routines
+   - Set goals (lose weight, gain muscle, improve endurance, etc.)
+   - AI adjusts recommendations based on goals
+
+5. **Community/Social Features:**
+   - Leaderboard (optional, privacy-respecting)
+   - Share achievements (optional)
+   - Not the main focus, but some people like competition
+
+6. **Cloud Sync & Analytics Dashboard:**
+   - Data synced to cloud (access from multiple devices)
+   - Admin dashboard for us (see user analytics, engagement, etc.)
+   - User dashboard with comprehensive charts and insights
+
+**MVP Goals (Scaled Down):**
+
+For the MVP, we'd like to at least have:
+- Partial wearable integration (maybe start with just Fitbit, or Fitbit + Apple Watch)
+- Local + cloud data model (local storage with sync capability)
+- "Smart Summary" prototype (even if AI is basic, show the concept)
+- Basic admin dashboard (see how many users, what they're tracking)
+
+**Tech Preferences:**
+
+- React Native frontend (iOS + Android)
+- Python/FastAPI backend for AI processing (or Firebase Functions?)
+- Firebase/Firestore for MVP infrastructure (cloud database, user auth)
+- Integration with wearable APIs (Fitbit, Apple HealthKit, Garmin Connect)
+
+**Timeline:**
+8-10 weeks initially thought, but flexible based on scope.
+
+**Budget:**
+Around $7k for MVP. We're raising seed funding, so if we need to go higher, we can discuss it. But $7k is what we have allocated right now.
+
+**Success Criteria:**
+
+- Users can connect their wearable and see data automatically sync
+- App provides useful daily summaries/recommendations
+- Admin dashboard shows user engagement metrics
+- App feels "smart" and valuable, not just another tracker
+
+**Questions for Jake:**
+
+- How complex is wearable integration really? I've heard it's doable but want to understand the effort.
+- For AI — can we use existing AI services (like OpenAI) or do we need to build custom models?
+- What's the ongoing cost of AI API calls? Does it scale okay?
+- Can we build this incrementally? Like MVP with basic features, then add more wearable platforms and better AI later?
+
+**Why This Matters:**
+
+Most fitness apps are either basic trackers (manual entry, simple charts) or social platforms (Instagram for fitness). There's not much that combines wearable data + AI insights in a privacy-respecting way. That's the gap we're filling.
+
+The MVP needs to demonstrate the core value: automatic data collection from wearables + smart AI analysis. Even if it's simplified, those two pieces need to be there.
+
+Let me know what you think!
+
+— Dana Ruiz
+Founder, BodySyncAI
+
+

@@ -1,0 +1,18 @@
+**Freelancer Clarifications - Dictation Notes**
+**Project:** PetGearStore Chatbot MVP
+**Date:** March 23, 2025
+**Consultant:** Ryan Chen
+
+---
+
+**Clarification Note 1:**
+
+Need to flag that multi-channel integration will add roughly 40% more dev time when we actually implement it. The client doesn't fully grasp the difference between a web-based bot vs cross-platform connectors — webhooks, OAuth flows, platform-specific message formatting, rate limits, compliance requirements, it's all extra complexity. The architecture I'm building now will make it easier, but "easier" doesn't mean "simple". Keep scope tight for MVP, make sure the document has an explicit boundary section so they understand what's included vs. what's future work.
+
+---
+
+**Clarification Note 2:**
+
+Client seems flexible, which is good, but I'm seeing a pattern where they keep adding "small" things. Personalization, rich media, multi-channel architecture — each one by itself seems minor, but together they're starting to push the scope. Best to propose a milestone split now: MVP deliverable, then Phase 2 for the personalization and actual multi-channel connectors. The document needs explicit boundary section, and I'll make sure the payment structure reflects milestones so we don't get stuck doing extra work without compensation.
+
+

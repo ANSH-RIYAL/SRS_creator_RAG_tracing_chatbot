@@ -1,0 +1,55 @@
+PetGearStore Chatbot - Notes After Scope Discussion
+Ryan Chen, March 23, 2025
+
+Alright so I've gone through Alex's doc and all the back-and-forth emails. This started pretty straightforward but there's been some scope drift. Need to make sure I capture what's actually being built vs. what's deferred.
+
+Original ask: Web chatbot for FAQs, product search, policy questions. Budget $3,500, 4-5 weeks.
+
+What actually got added:
+- Multi-channel architecture (web-only for MVP, but backend should be ready for WhatsApp/Messenger later)
+- Product images inline in chat responses (not just text, but actual product cards with images)
+- They keep asking about personalization - had to push that to Phase 2
+
+The multi-channel thing is interesting. Alex wants the architecture to support it, but not build it. That's reasonable - separating the core logic from the interface layer makes sense anyway. But I need to be clear that actually ADDING WhatsApp/Messenger connectors later is still significant work (probably 40% more time). Just having the architecture ready doesn't mean it's free.
+
+Product images - that's fine, not a huge add. React widgets can do rich media easily. Just means I'm rendering cards instead of plain text links.
+
+Personalization though - Alex keeps bringing it up. Repeat customer tracking, remembering purchase history, suggesting based on past buys. That's a whole feature set:
+- Customer account linking (or at least session/cookie persistence)
+- Purchase history integration
+- Recommendation algorithm
+- State management across sessions
+
+I've told them Phase 2. Under 5-6 week timeline and $4k budget, that doesn't fit. They're flexible on budget though (went from $3,500 to $4,000), and timeline extended to 5-6 weeks to accommodate the architecture work.
+
+Breed-specific sizing is going to be interesting. "Large" for a Golden Retriever vs. "Large" for a Great Dane - totally different. I'll need breed-to-size mapping data from them. They said product attributes are decent but "some products tagged better than others" - that's a bit vague. Need to clarify what data I'm working with.
+
+Technical stack:
+- React widget, Shopify API for products/orders
+- Vertex AI for embeddings + Gemini Pro for responses
+- Firestore for logging
+- Backend needs to be channel-agnostic (modular design)
+
+Timeline feels tight now. 5-6 weeks with:
+- Week 1: Setup + architecture (multi-channel ready)
+- Weeks 2-3: Core dev (widget, product search with images, breed logic)
+- Week 4: Training + breed/size matching logic
+- Weeks 5-6: Testing, refinement, deployment
+
+Budget breakdown:
+- Core chatbot: ~$3,200
+- Multi-channel architecture design: ~$500 (extra planning/abstraction)
+- Rich media/images: ~$300
+
+Total: $4,000
+
+I should document that personalization and actual multi-channel connectors are Phase 2. Don't want them thinking "architecture ready" = "ready to deploy to WhatsApp next week."
+
+Also need to get from them:
+- 200-300 chat samples for training
+- Breed-to-size mapping (Excel/CSV)
+- Clarification on product attribute completeness
+
+Scope feels manageable but I need to draw clear boundaries or this will keep expanding. They seem flexible which is good, but also means they might keep adding "small" things.
+
+

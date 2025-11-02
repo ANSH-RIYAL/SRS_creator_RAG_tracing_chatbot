@@ -1,0 +1,18 @@
+**Freelancer Clarifications - Dictation Notes**
+**Project:** EcoBox Automation Suite
+**Date:** April 3, 2025
+**Consultant:** Ryan Chen
+
+---
+
+**Clarification Note 1:**
+
+Client scope ballooned into a multi-module CRM platform. Started as chatbot, now it's chatbot + CRM + dashboard + email automation. I've negotiated it down to $7,500 from the original $5,000 budget, but honestly this should be $10,000-$15,000 for what they're asking. The trade-off is we're cutting corners on dashboard polish and email complexity. Make sure the SRS clearly states Phase 1 limitations. If I don't draw a hard line now, I'll get squeezed on time and cost. Already had to explain multiple times that this isn't a $5k project — took 5 emails back and forth. Need to lock scope tight.
+
+---
+
+**Clarification Note 2:**
+
+Need a payment structure section in the document: deposit, mid-delivery milestone, and handoff payment. Client proposed 40/30/30 split which is reasonable, but I need it documented clearly. Also need to define the "midpoint milestone" precisely — chatbot + CRM logging functional, with dashboard and email as "in progress" but not required for that payment. This protects both of us. The client seems reasonable but keeps pushing boundaries, so clear milestones are essential.
+
+

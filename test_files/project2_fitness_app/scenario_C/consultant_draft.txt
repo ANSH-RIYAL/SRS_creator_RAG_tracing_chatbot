@@ -1,0 +1,106 @@
+BodySyncAI - Notes After Scope Negotiation
+Jake Morrison, April 20, 2025
+
+This one started as a typical fitness tracker request, ended up wanting a full wearable integration + AI platform. Took multiple emails to get anywhere realistic.
+
+Original request: Fitness app with wearable sync + AI recommendations. Budget $7k, 8-10 weeks. That's... optimistic.
+
+What Dana actually wants:
+- Wearable integration (Fitbit, Apple Watch, Garmin initially, now just Fitbit for MVP)
+- AI-generated summaries and recommendations
+- Nutrition logging integration
+- Admin dashboard
+- Cloud sync
+- Custom routines
+- Community features (later)
+
+That's not an MVP. That's a full platform. Market rate for wearable integration alone is $5k-8k. AI backend + processing is another $3k-5k. Admin dashboard is $2k-3k. Total realistic cost: $10k-15k, 12-16 weeks.
+
+She's not grasping the complexity:
+- Wearable APIs require OAuth flows, rate limit handling, data parsing
+- Apple HealthKit needs native iOS code (Swift/Objective-C), can't do it purely in React Native
+- Each wearable platform has different data structures, different authentication
+- AI summaries need backend service, database, API calls (costs money per call)
+- Testing wearable integration requires actual devices (can't fully test in simulators)
+
+Went through multiple proposals:
+1. Full vision = $13k, 14-16 weeks (realistic but over her budget)
+2. She pushed back, asked about simplifying
+3. I proposed Fitbit-only + mock AI + simplified dashboard = $8,500, 10-12 weeks
+4. Still above her $7k budget, but closer
+
+What $8,500 gets (revised scope):
+- Core app (workout logging, charts, manual entry)
+- Fitbit integration (steps, heart rate, sleep, workouts)
+- Mock AI summaries (rule-based, formulaic - not real LLM but feels smart)
+- Basic admin dashboard (user count, simple charts)
+- Firebase backend (Firestore + Functions for serverless logic)
+- Cloud sync (Firestore)
+
+What we're cutting:
+- Apple Watch integration (deferred to Phase 2 - saves 1-2 weeks)
+- Real AI/LLM (using rule-based summaries for MVP, looks smart enough)
+- Garmin integration (deferred to Phase 2)
+- Advanced analytics (just basic charts)
+- Nutrition logging (deferred - that's a whole other module)
+- Community features (explicitly deferred)
+
+Technical challenges:
+1. Fitbit API integration:
+   - OAuth 2.0 flow
+   - API rate limits (need batching/polling strategy)
+   - Data parsing (Fitbit JSON structure is complex)
+   - Handling token refresh
+   - Error handling (what if Fitbit API is down?)
+
+2. Mock AI summaries:
+   - Need rules engine (if workout_count > 3 this week, show positive message)
+   - Aggregate data (average heart rate, sleep patterns, activity trends)
+   - Generate readable text summaries
+   - Make it feel personal, not robotic
+
+3. Firebase backend:
+   - Firestore for user data storage
+   - Functions for summary generation (triggered daily or on-demand)
+   - User authentication
+   - Data sync between devices
+
+Timeline breakdown:
+- Weeks 1-2: Core app setup, navigation, UI
+- Weeks 3-4: Workout logging, charts, local storage
+- Weeks 5-6: Fitbit integration (OAuth, API calls, data sync)
+- Weeks 7-8: Firebase setup, cloud sync, data aggregation
+- Weeks 9-10: Mock AI summaries, admin dashboard
+- Weeks 11-12: Testing, polish, edge cases
+
+Still 10-12 weeks (tight). If anything goes wrong with Fitbit API or Firebase setup, could slip.
+
+Budget breakdown:
+- Core app: ~$3,500
+- Fitbit integration: ~$2,500 (complex, lots of edge cases)
+- Firebase + cloud sync: ~$1,200
+- Mock AI + summaries: ~$800
+- Admin dashboard: ~$500
+
+Total: $8,500
+
+Key risks:
+1. Fitbit API changes or rate limits hit harder than expected
+2. Apple HealthKit requirements (if we add it later) require native code
+3. Firebase Functions costs (pay per invocation, could add up)
+4. Timeline pressure (she needs demo in 12 weeks for investors)
+5. Scope creep (already happened once, might happen again)
+
+I've documented explicit limitations. She needs to understand this is "demonstrable MVP" not "full-featured platform." The mock AI needs to be good enough for investor demos but isn't real machine learning.
+
+Also need to clarify:
+- Fitbit data refresh frequency (real-time? hourly? daily?)
+- Admin dashboard access (web dashboard or in-app?)
+- Summary generation (daily automatic? on-demand? both?)
+- User onboarding flow (how do they connect Fitbit initially?)
+
+This project will require careful scope management. The pattern of asking for "just one more thing" is already visible. Need to lock boundaries tight.
+
+Payment structure should be milestone-based to protect both of us. Something like 40/40/20 (upfront, midpoint, completion).
+
+

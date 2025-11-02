@@ -1,0 +1,107 @@
+**FitPulse App MVP — Founder Notes**
+
+**Written by:** Lauren Mitchell
+**Date:** April 3, 2025
+**Purpose:** Initial vision document for FitPulse fitness tracking app
+
+Hi! I'm Lauren, and I'm building FitPulse — a fitness tracking app for people like me who work out regularly but don't want to post their fitness life on social media.
+
+**My Motivation:**
+
+I've been lifting weights for about 3 years now, and I've tried pretty much every fitness app out there. They all feel the same: cluttered, social media-focused, more about showing off than actually tracking progress. I just want something clean and private where I can log my workouts and see my progress over time. That's it. No feeds, no comments, no "share your PR" stuff.
+
+I currently use a physical notebook, but it's annoying to carry around and I lose it sometimes. Plus, I can't easily see trends or charts. I'd love a digital version that I can actually stick with long-term.
+
+**Main Goals:**
+
+1. **Manual Workout Logging:** Let users record workouts easily. Exercise name, sets, reps, weight, date — the basics. No fancy AI or automatic detection. Just simple manual entry.
+
+2. **Progress Tracking:** Show progress over time with simple graphs and charts. Things like:
+   - How much weight I'm lifting for a given exercise over weeks/months
+   - Total volume (sets × reps × weight) per workout
+   - Total number of workouts per week/month
+   - Maybe some basic body stats tracking (weight, waist, arms, etc.)
+
+3. **Weekly Summaries:** Generate a simple summary each week showing what I accomplished. Like "You completed 4 workouts this week" or "You increased your bench press by 5 lbs." Just motivational, not complicated.
+
+**Core Features I Want:**
+
+1. **Workout Logging:**
+   - Exercise name (free text or maybe pick from a list?)
+   - Sets, reps, weight for each exercise
+   - Date/time stamp
+   - Notes field (optional — sometimes I want to jot down "felt really good today" or "knee was bothering me")
+
+2. **Progress Charts:**
+   - Weight lifted per exercise over time (line chart probably?)
+   - Volume tracking (total weight moved per workout)
+   - Maybe a simple calendar view showing workout days
+
+3. **Body Measurements:**
+   - Basic tracker for things like body weight, waist circumference, arm size, etc.
+   - Simple list view with dates, maybe a basic trend chart
+   - This is secondary to workout tracking, so it can be simple
+
+4. **Data Export:**
+   - Export all data as CSV or PDF (just in case I want to backup or analyze elsewhere)
+   - Maybe JSON export too? Not sure if that's useful, but some apps do it
+
+5. **Theme Toggle:**
+   - Light theme/dark theme option. I prefer dark mode personally, but some people like light.
+
+6. **Local Storage:**
+   - Everything stored on the device only (SQLite or whatever works)
+   - No cloud sync needed for MVP
+   - Offline-first (works without internet)
+
+**Nice-to-Have (If Time Permits):**
+
+- **Workout Templates:** Save common routines so I don't have to type "Bench Press, Squat, Deadlift" every single time. Just pick "Push Day" or whatever and it pre-fills.
+- **Manual Backup:** Export/import data so I can backup my phone and restore if I get a new device.
+
+**Platform:**
+
+Android and iOS. React Native seems like the obvious choice since I want both platforms and don't want to build twice. I'm not super technical, so I'll trust your judgment on the stack.
+
+**Timeline:**
+
+I'd love to have a first build to test within 6 weeks, and then maybe 2 more weeks for polish/testing before thinking about App Store submission. But I'm flexible if that's not realistic.
+
+**Design Reference:**
+
+I really like the aesthetic of apps like "Strong" and "Simple Workout Log" — minimalist, black and white UI, not a lot of colors. Clean typography. That's the vibe I'm going for.
+
+**Budget:**
+
+I've set aside around $4,500 for the MVP. I know app development can be expensive, so I'm open to adjusting if we need to, but that's my starting point. I'd rather have a really solid MVP than a half-built version of something more ambitious.
+
+**What I DON'T Want:**
+
+- Social features (no sharing, no feeds, no comments)
+- Cloud syncing (not needed for MVP)
+- Wearable integrations (Apple Watch, Fitbit, etc. — maybe later but not now)
+- AI recommendations or coaching
+- Subscription plans or in-app purchases (keep it simple)
+- Workout plans or routines (users create their own)
+
+**Questions I Have:**
+
+- How long does app store submission typically take?
+- Can I update the app myself after launch, or do I need to go through you?
+- What happens if I want to add features later?
+- How do updates work? Do users automatically get them?
+
+**Success Metrics:**
+
+I'll consider this successful if:
+- The app is simple and easy to use (I can log a workout in under 30 seconds)
+- It helps me stay consistent (the weekly summary motivates me)
+- The charts are actually useful (I can see real progress trends)
+- It feels private and personal (no unnecessary data collection)
+
+That's pretty much it! I'm sure there are technical details I haven't thought about, so happy to discuss anything you think is missing or unclear.
+
+— Lauren Mitchell
+Founder, FitPulse
+
+

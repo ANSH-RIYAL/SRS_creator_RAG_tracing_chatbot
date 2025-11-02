@@ -1,0 +1,18 @@
+**Freelancer Clarifications - Dictation Notes**
+**Project:** FitPulse Fitness Tracking App MVP
+**Date:** April 8, 2025
+**Consultant:** Jake Morrison
+
+---
+
+**Clarification Note 1:**
+
+I'll include workout templates as a stretch goal since it's an easy modular addition. Just save workout structures (exercise list with placeholder values) and let users reuse them. Doesn't add much complexity. The "nice-to-have" list seems totally reasonable, so I'll try to fit templates in if time permits.
+
+---
+
+**Clarification Note 2:**
+
+Going to predefine 5-6 default exercises in the app (Bench Press, Squat, Deadlift, Overhead Press, Barbell Row, Pull-ups) so users have something to start with. Makes onboarding smoother. They can still add custom exercises, but having defaults helps people get started faster.
+
+

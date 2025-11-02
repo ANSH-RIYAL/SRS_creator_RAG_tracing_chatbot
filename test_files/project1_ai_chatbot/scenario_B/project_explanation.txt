@@ -1,0 +1,89 @@
+**PetGearStore AI Chat Assistant — First Draft**
+
+**Written by:** Alex Thompson, Co-Founder
+**Date:** March 17, 2025
+**Project:** AI Chatbot for Customer Support Automation
+
+Our team of 4 handles a ton of repetitive questions from customers every day. Things like "what size harness fits my dog?", "how do returns work?", "do you ship to Canada?", "what material is this made of?" — the same questions over and over. It's exhausting, and we're not giving customers great service because we're always behind on responses.
+
+**Main Idea:**
+Build a chatbot for our website that can answer these automatically and help customers find products. We want it to be smart enough to understand context, not just keyword match.
+
+**Core Requirements:**
+
+1. **Website Integration:**
+   - Integrate directly into the website as a floating chat button. Should be visible but not annoying.
+   - Work on both desktop and mobile (most of our traffic is mobile).
+   - Match our brand colors and style (we use blues and greens, playful/friendly vibe).
+
+2. **Product Search Capabilities:**
+   - Allow customers to search for products by breed (e.g., "harness for German Shepherd"), size (small, medium, large, XL), or keyword (like "durable", "waterproof", "chew-proof").
+   - Should show relevant products with images, prices, and links.
+   - Can handle multi-criteria searches (e.g., "large waterproof dog bed").
+
+3. **Policy Information:**
+   - Provide instant answers to store policies:
+     - Returns (30 days, items must be in original condition)
+     - Shipping (free over $50, otherwise $6.99 flat rate, international varies)
+     - Delivery times (US: 3-5 business days, international: 7-14 days)
+     - Size charts and fitting guides
+
+4. **Future Multi-Channel Support:**
+   - Eventually connect to WhatsApp and Messenger. We get a lot of DMs on Instagram too, so that might be worth connecting eventually.
+   - Not needed for MVP, but the system should be built so we can add these later.
+
+**Additional Thoughts:**
+
+- Maybe the chatbot could also track repeat customers and personalize suggestions? Like if someone buys a large dog harness, it could remember that and suggest large-size items next time they chat. Not sure if that's MVP or later.
+
+- Could it send follow-up emails after a chat? Like if someone asked about returns but didn't complete one, remind them? Not critical, just thinking.
+
+- Should integrate with our Shopify store to pull real-time product data, prices, stock status (if low stock, mention it).
+
+**What We DON'T Want:**
+- Overly robotic responses (should feel natural)
+- Long wait times (should respond quickly)
+- Redirecting to pages when a direct answer would work
+- Asking for too much personal info upfront
+
+**Technical Preferences:**
+- We're on Shopify, so integration should be straightforward
+- Want something we can update ourselves (add new answers, tweak responses) without needing to code
+- Should work reliably — we can't have it breaking down during busy times
+
+**Success Criteria:**
+- Handle at least 60-70% of common inquiries without human intervention
+- Reduce our team's daily support time by at least 50%
+- Positive customer feedback (or at least no complaints)
+- Fast response times (under 3 seconds ideally)
+
+**Questions for Ryan:**
+- How do we update the bot's answers after launch?
+- Will it learn from customer interactions over time?
+- What happens if it doesn't know an answer?
+- Can we see analytics on what customers are asking?
+- How much maintenance will this need?
+
+**Budget & Timeline:**
+- Budget: Around $3,500 (flexible up to $4,000 if needed)
+- Timeline: Hoping to test a first version within 4-5 weeks
+- We're flexible on exact features if it means getting something working faster
+
+**Additional Notes:**
+We're a growing business, so the solution needs to scale with us. We're adding 20-30 new products per month, and customer volume is increasing. Can't afford to rebuild this in 6 months, so we need something solid.
+
+Also, our product catalog includes:
+- Dog harnesses, leashes, collars (multiple sizes per item)
+- Cat carriers, scratching posts
+- Pet beds (various sizes, materials)
+- Toys and treats (breed-specific sometimes)
+- Feeding accessories (bowls, dispensers)
+
+The chatbot needs to understand that some items come in multiple sizes, and size recommendations vary by breed. Like a "large" harness for a Golden Retriever is different from a "large" for a Great Dane. This is one of our biggest pain points in customer service — people ordering the wrong size.
+
+That's all I can think of for now. Happy to answer any questions!
+
+— Alex Thompson
+Co-Founder, PetGearStore
+
+

@@ -1,0 +1,99 @@
+**UrbanLeaf Home Goods — AI Chatbot MVP Vision**
+
+**Written by:** Sara Martinez, Founder
+**Date:** March 8, 2025
+**Purpose:** Initial requirements document for our AI chatbot project
+
+Hi! I'm Sara, and I run UrbanLeaf Home Goods. We're a small eCommerce business specializing in sustainable home decor and kitchen goods. We've been in business for about 3 years now, and sales have been growing steadily, which is great — but it also means customer service is taking up way more of my time than I'd like.
+
+I want a chatbot for our eCommerce store that can take care of basic repetitive messages I get through our "chat with us" button on the website.
+
+**Main Goals:**
+
+First, I want to reduce the time I spend manually responding to simple questions. Every single day, I get messages like:
+- "Where's my order?"
+- "When will I get my package?"
+- "How long does shipping take?"
+- "Can I return this?"
+- "Do you ship to [state/country]?"
+- "What's your return policy?"
+
+These are all valid questions, but answering them individually takes hours, and honestly, the answers are always the same. If a bot could handle these automatically, that would free me up to focus on the more complex customer issues, design work, and actually running the business.
+
+Second, I'd like the chatbot to help customers find items. We have around 150 products in our catalog now, and sometimes customers will ask things like "Do you have kitchen towels?" or "I'm looking for something in blue for my bathroom" or "What planters do you have?" It would be really helpful if the chatbot could search the product catalog based on keywords or descriptions and show relevant products.
+
+Third, I want it to provide quick answers to store policies. Things like shipping costs, return windows, exchange policies, etc. These are all written down on our website, but customers don't always want to hunt through pages to find them. If the bot can just answer directly, that's much better.
+
+**Requirements I Imagine:**
+
+1. **Chatbot Appearance and Integration:**
+   - The chatbot should appear on every product page in the bottom-right corner (that's where most sites put them, right? That seems standard).
+   - It should be visually consistent with our brand — we use a lot of green and beige tones, very natural/organic aesthetic.
+   - It should be easy to open and close, not intrusive.
+
+2. **Order Status Functionality:**
+   - The chatbot should be able to look up order information when customers provide either:
+     - Their email address (the one they used to place the order)
+     - Their order number
+   - It should be able to tell them:
+     - Whether the order has shipped
+     - Expected delivery date
+     - Current shipping status (processing, shipped, in transit, delivered)
+     - Tracking number if available
+
+3. **Intent Recognition:**
+   - The chatbot should understand common ways people phrase questions. For example:
+     - "my order is late" or "where's my package" or "when will I get my order" → all should trigger order lookup
+     - "can I return this?" or "what's your return policy?" or "how do returns work?" → all should provide return policy info
+     - "shipping cost" or "how much is shipping" → should provide shipping policy info
+   - It doesn't need to be perfect, but it should handle the most common phrasings.
+
+4. **Reporting:**
+   - I'd like to receive a daily report summarizing all chat interactions. Something like:
+     - Total number of conversations
+     - Most common questions/topics
+     - Number of successful resolutions vs. escalations
+     - Maybe a few sample conversations so I can see how it's performing
+   - The report should be sent via email, ideally first thing in the morning.
+
+5. **Tone and Voice:**
+   - The chatbot tone should sound friendly and natural, not overly robotic. We're a small business, and I want customers to feel like they're talking to a real person (even if they're not).
+   - It should use clear, simple language — no jargon.
+   - It should apologize if it doesn't understand something and offer to help in another way.
+
+**Possible Future Enhancements (Not MVP):**
+
+If this works well, I might eventually want to:
+- Make it respond to Instagram DMs or emails too (I get a lot of questions there as well)
+- Add more advanced product recommendation logic
+- Integrate with our inventory system to tell customers if something is out of stock
+- Add multilingual support (we do get some international orders)
+
+But for now, let's just focus on getting the basics working. I don't want to overcomplicate things.
+
+**Budget & Timeline:**
+
+Ideally, I'd like to get this MVP running within 3–4 weeks. I know that might be aggressive, but I'm hoping since the scope is pretty focused, it's doable.
+
+Budget-wise, I've set aside somewhere between $2,000–$3,000 for this project. I'm not sure if that's realistic or not, but that's what I can commit to right now. If we need to adjust, we can discuss it.
+
+**Questions I Have:**
+
+- How much maintenance will this need after it's built?
+- Will I be able to update the answers/responses myself, or do I need to go through you?
+- What happens if there's a technical issue or the bot stops working?
+- Do I need to pay for any ongoing services (like API costs, hosting, etc.) beyond the initial build?
+
+**Success Metrics:**
+
+I'll consider this successful if:
+- I'm spending less than 30 minutes a day on basic customer service questions
+- Customer satisfaction stays the same or improves (I don't want the bot to make things worse)
+- The bot can successfully handle at least 70-80% of common inquiries without needing human intervention
+
+That's about it! Let me know if you need any clarification or additional information.
+
+— Sara Martinez
+Founder, UrbanLeaf Home Goods
+
+

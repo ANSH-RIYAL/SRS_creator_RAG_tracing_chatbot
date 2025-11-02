@@ -1,0 +1,100 @@
+**LiftTrack — Project Description**
+
+**Written by:** Rajiv Patel, Founder
+**Date:** April 8, 2025
+**Project:** Fitness Tracking Mobile App MVP
+
+Goal: Build an MVP mobile app for individual fitness tracking, primarily targeting gym and home workout users. The app should help people track their progress, plan workouts, and see improvements over time.
+
+**Core Features:**
+
+1. **Workout Logging:**
+   - Record exercises manually (exercise name, sets, reps, weight, rest time)
+   - Date/time tracking
+   - Notes field for each workout
+   - Ability to edit/delete past workouts
+
+2. **Progress Charting:**
+   - Weight lifted per exercise over time (line charts)
+   - Total volume per workout (sets × reps × weight)
+   - Workout frequency (how many workouts per week/month)
+   - Maybe strength curve charts? I've seen some apps show this
+
+3. **Body Measurement Logging:**
+   - Track body weight, waist, arms, chest, etc.
+   - Date-stamped entries
+   - Simple trend visualization
+
+4. **Progress Photos (Optional but Nice):**
+   - Allow users to attach photos to workouts or store in a gallery
+   - Visual progress tracking is really motivating for people
+   - Could be MVP or Phase 2, not sure yet
+
+5. **Routine Planner:**
+   - Users can create and save workout templates (like "Push Day", "Pull Day")
+   - Schedule which routines on which days
+   - Easy to reuse common workouts
+
+6. **Cloud Backup (Phase 2, Optional):**
+   - Export data to JSON/CSV
+   - Eventually sync to cloud (Firebase maybe?) so users don't lose data if they change devices
+   - Not critical for MVP, but architecture should support it
+
+**Technical Preferences:**
+
+- React Native (cross-platform is important)
+- Local data storage for MVP (SQLite probably)
+- Simple UI (clean, not cluttered)
+- Manual data entry only (no AI or automatic detection)
+
+**Details:**
+
+- Users should be able to create and save routines easily
+- Data stored locally but exportable (JSON, CSV formats)
+- No social features (this is personal tracking only)
+- Offline-first (works without internet)
+- Theme options (light/dark)
+
+**Additional Features I'm Thinking About:**
+
+- Rest timer between sets (useful during workouts)
+- PR tracking (personal records — highlight when someone beats their best)
+- Maybe nutrition logging? Just basic macros? Not sure if that's MVP or later.
+
+**Questions I Have:**
+
+- How long does development typically take?
+- What about app store submission?
+- Can we add features later if this works well?
+- Should we build for both iOS and Android from the start?
+
+**What We DON'T Want:**
+
+- Social media integration
+- Automatic workout detection (manual entry only)
+- Subscription plans or premium features (keep it simple)
+- Complex AI recommendations
+
+**Success Criteria:**
+
+- Users can log a workout quickly (under 1 minute)
+- Charts clearly show progress over time
+- App is stable and doesn't crash
+- Clean, intuitive UI
+
+**Budget & Timeline:**
+
+- Budget: $5,500 (can stretch to $6k if features grow)
+- Timeline: 8-10 weeks max ideally
+- We're flexible on exact features if it means getting something working faster
+
+**Platform Target:**
+
+Both Android and iOS. React Native makes sense if that works for cross-platform.
+
+Let me know what you think!
+
+— Rajiv Patel
+Founder, LiftTrack
+
+

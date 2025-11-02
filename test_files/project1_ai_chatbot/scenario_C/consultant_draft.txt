@@ -1,0 +1,74 @@
+EcoBox Project - Notes After Scope Negotiation
+Ryan Chen, April 3, 2025
+
+Okay this one got messy. Started as a chatbot request ($2,500-$4,000 typical), ended up as a full automation platform. Took 5 emails back and forth to get anywhere close to realistic.
+
+Original request: Chatbot for customer inquiries. Budget $5k, 6 weeks.
+
+What Dana actually wants (after reviewing her doc):
+- Chatbot (that's fine)
+- Full CRM system (from scratch, they don't have one)
+- Analytics dashboard with real-time charts
+- Email automation (triggers, templates, integration)
+- Everything integrated and working together
+
+That's not a chatbot project. That's a full customer service platform. Market rate for this is $10k-$15k, 12-14 weeks minimum.
+
+She's not understanding the scope difference. Keeps saying "we need it all connected" as if that's just a checkbox. Each module is significant work:
+- CRM = data models, storage, APIs, customer profile management
+- Dashboard = data pipeline, chart libraries, filtering, export
+- Email automation = trigger logic, template system, service integration
+- Integration between all of them = another 20-30% of total effort
+
+Went through multiple proposals:
+1. Phased approach (Phase 1: chatbot+basic CRM, Phase 2: dashboard+email) - $8,300 total
+2. She countered asking for everything in one phase with extended timeline
+3. I explained why $5k doesn't work, proposed $7,500 for streamlined version
+4. She pushed back, asked about discount for "one project"
+5. Finally settled on $7,500, 10 weeks, with clear limitations
+
+What $7,500 gets:
+- Chatbot (full functionality)
+- CRM logging (store interactions, link to customers, basic query/search)
+- Basic dashboard (simple charts, not fancy visualizations)
+- Simple email automation (basic triggers, no complex sequences)
+- Full integration (all modules connected)
+
+What we're cutting to fit budget:
+- Dashboard: Basic charts only (line, bar, pie). No drill-downs, no advanced visualizations, no custom charting libraries.
+- Email: Single trigger emails only. No multi-step sequences, no A/B testing, no complex personalization.
+- CRM: Core logging and query. No advanced segmentation, no custom reporting beyond basic exports.
+
+This is still tight. The integration work alone between 4 modules is significant. Each module needs to work standalone AND together. Testing complexity is high.
+
+Payment structure they proposed (40/30/30):
+- $3,000 upfront
+- $2,250 at midpoint (week 5 - chatbot + CRM functional)
+- $2,250 on completion
+
+I need to define "midpoint" clearly - chatbot + CRM logging working, dashboard and email "in progress" but not required for that payment. Protects both of us.
+
+Timeline breakdown:
+- Weeks 1-2: Foundation (architecture, Firestore schema, Shopify integration)
+- Weeks 3-5: Core dev (chatbot, CRM logging, basic analytics pipeline)
+- Weeks 6-8: Enhancement (advanced chatbot features, dashboard UI, email triggers)
+- Weeks 9-10: Integration testing, optimization, training, deploy
+
+This is aggressive. Honestly 12 weeks would be safer, but they pushed for 10. I'll need to be very disciplined on scope or it'll slip.
+
+Key risks:
+1. They keep adding "small" things. Already happened - started as chatbot, now it's platform. Need hard boundaries.
+2. Integration complexity - 4 modules all talking to each other. If one breaks, cascading failures possible.
+3. Budget pressure - $7,500 for what should be $10k+. Means cutting corners, which means potential quality issues.
+4. Timeline pressure - 10 weeks is tight. Any unexpected issues = delay.
+
+I've documented explicit limitations in the scope. Need to make sure they understand this is a "functional but streamlined" version, not a "full-featured platform."
+
+Also need to clarify:
+- They use ReCharge for subscriptions, might switch. Need abstraction layer.
+- Mailchimp integration - might be Phase 2 if it's too much work.
+- International expansion mentioned in their doc - explicitly out of scope for MVP.
+
+This project will require regular check-ins to prevent further scope creep. They seem reasonable but the pattern is concerning.
+
+

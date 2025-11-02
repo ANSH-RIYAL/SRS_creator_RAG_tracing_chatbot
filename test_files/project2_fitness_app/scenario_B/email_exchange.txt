@@ -1,0 +1,167 @@
+**Email Exchange - LiftTrack Fitness App Project**
+
+===========================================
+**Email 1 – Freelancer → Client (Initial Pitch)**
+===========================================
+Date: April 10, 2025, 11:23 AM
+From: Jake Morrison <jake.morrison@mobile.dev>
+To: Rajiv Patel <rajiv@lifttrack.app>
+Subject: Proposal: MVP Development (Fitness Tracking App)
+
+Hi Rajiv,
+
+Read your brief — looks like a well-defined MVP idea. I've developed multiple React Native apps for early-stage founders and can help get your first working version out fast.
+
+I've built similar fitness tracking apps before, so I understand the core requirements: workout logging, progress tracking, routine planning, etc. The stack is familiar territory.
+
+Could you share the detailed feature breakdown or requirements document? That'll help me estimate timeline and cost more accurately.
+
+Looking forward to learning more about LiftTrack!
+
+Best,
+Jake Morrison
+Mobile App Developer
+jake.morrison@mobile.dev
+(512) 555-2234
+
+===========================================
+**Email 2 – Client → Freelancer**
+===========================================
+Date: April 11, 2025, 3:42 PM
+From: Rajiv Patel <rajiv@lifttrack.app>
+To: Jake Morrison <jake.morrison@mobile.dev>
+Subject: Re: Proposal: MVP Development (LiftTrack)
+
+Hi Jake,
+
+Thanks for getting in touch. I've attached my document (`project_explanation.txt`) with the details.
+
+In short, the app should track daily workouts, body metrics, and optionally allow users to plan routines. Initially, I only want local storage — but depending on timeline, we might add a basic cloud backup (Firebase). I know cloud adds complexity, so we can defer it if needed, but it'd be nice to have the option.
+
+Budget-wise, I'm thinking around $5,500, but can stretch to $6k if features grow a bit.
+
+Let me know what you think!
+
+Best,
+Rajiv Patel
+Founder | LiftTrack
+rajiv@lifttrack.app
+(415) 555-7788
+
+===========================================
+**Email 3 – Freelancer → Client**
+===========================================
+Date: April 12, 2025, 9:15 AM
+From: Jake Morrison <jake.morrison@mobile.dev>
+To: Rajiv Patel <rajiv@lifttrack.app>
+Subject: Re: LiftTrack MVP - Quick Clarifications
+
+Hey Rajiv,
+
+Got it, thanks. I'll send a requirement draft before our call. Just a couple quick clarifiers:
+
+1. **Cloud Backup:** When you say "cloud backup," do you mean automatic sync across devices, or manual export/upload? Big difference in complexity.
+
+2. **Media Support:** Should the MVP support photo tracking? Like progress photos, or photos of exercises? I saw you mention it in the doc but want to confirm if it's MVP or later.
+
+Cheers,
+Jake
+
+===========================================
+**Email 4 – Client → Freelancer**
+===========================================
+Date: April 12, 2025, 4:18 PM
+From: Rajiv Patel <rajiv@lifttrack.app>
+To: Jake Morrison <jake.morrison@mobile.dev>
+Subject: Re: LiftTrack MVP - Quick Clarifications
+
+Hey Jake,
+
+Let's keep it manual backup for now (like export JSON and user uploads to Firebase storage manually, maybe?). Not automatic sync, that's probably too much for MVP.
+
+But you're right about photos — maybe add photo tracking as an option if it's not too complex? People really like visual progress. Even if it's just storing a few photos locally, that would be valuable. I was looking at competitor apps and most of them have this.
+
+We can stretch the budget if needed. The $6k limit should be flexible.
+
+Also, one more thing I was thinking about — could we add some kind of rest timer? Like when someone finishes a set, they can start a timer for rest periods? That seems like it wouldn't be too hard to add.
+
+Thanks,
+Rajiv
+
+===========================================
+**Email 5 – Freelancer → Client**
+===========================================
+Date: April 13, 2025, 10:32 AM
+From: Jake Morrison <jake.morrison@mobile.dev>
+To: Rajiv Patel <rajiv@lifttrack.app>
+Subject: Re: LiftTrack MVP Scope Update
+
+Hi Rajiv,
+
+Photo tracking is definitely doable — we can store photos locally (device storage or within the app bundle). Not too complex, just adds permissions handling and image picker integration. I'll include that in the MVP scope.
+
+Rest timer is a good idea and actually pretty straightforward. Just a countdown timer that users can set between sets. Easy addition.
+
+Couple things to clarify:
+- For photo tracking, are you thinking photos linked to specific workouts, or just a general "progress photos" gallery? Both are possible, just affects the data model.
+- Routine planner — I assume this means users can create templates (like "Push Day" with specific exercises) and schedule them? Want to confirm the exact functionality you're envisioning.
+
+Also, on the Firebase backup — if we're building for potential Firebase integration later, I should modularize the data layer from the start so it's easier to add sync later. That's good architecture anyway, just means a bit more planning upfront. Doesn't change the MVP delivery much, but ensures we're not blocking future cloud features.
+
+Timeline-wise, with photos and rest timer added, we're probably looking at 8-10 weeks instead of the original 6-8. That okay?
+
+Let me know your thoughts and we can finalize scope on our call.
+
+Jake
+
+===========================================
+**Email 6 – Client → Freelancer**
+===========================================
+Date: April 13, 2025, 6:24 PM
+From: Rajiv Patel <rajiv@lifttrack.app>
+To: Jake Morrison <jake.morrison@mobile.dev>
+Subject: Re: LiftTrack MVP Scope Update
+
+Hey Jake,
+
+For photos — let's do both? Like photos linked to workouts (maybe "before workout" selfie?) and also a general progress gallery. Sounds more useful that way.
+
+Routine planner: Yeah, exactly. Create templates (like "Push Day", "Pull Day", "Leg Day") with exercises pre-filled, and users can schedule which days they want to do which routine. Nothing super complicated, just basic template + calendar view.
+
+8-10 weeks is fine. Budget-wise, $6k still works for me. Just want to make sure we're building something solid that can scale later.
+
+One last question — for the charts, could we show a few more types? Like not just weight over time, but also volume trends, PR tracking (personal records), maybe a strength curve chart? I've seen some apps do this and it's really motivating.
+
+Thanks,
+Rajiv
+
+===========================================
+**Email 7 – Freelancer → Client**
+===========================================
+Date: April 14, 2025, 2:11 PM
+From: Jake Morrison <jake.morrison@mobile.dev>
+To: Rajiv Patel <rajiv@lifttrack.app>
+Subject: Re: Finalizing Scope
+
+Hey Rajiv,
+
+More chart types is totally doable. Volume trends, PR tracking, strength curve — all feasible. Chart libraries handle this stuff well. I'll make sure we have a good variety.
+
+So final scope:
+- Workout logging (sets, reps, weight, date)
+- Progress photos (workout-linked + general gallery)
+- Body measurements tracker
+- Routine planner (templates + scheduling)
+- Rest timer
+- Advanced charts (weight, volume, PRs, strength curves)
+- Export/backup (JSON/CSV, Firebase-ready architecture)
+- Theme toggle
+
+Timeline: 8-10 weeks
+Budget: $6,000
+
+I'll send the formal requirements doc tomorrow for your review. Sound good?
+
+Jake
+
+
