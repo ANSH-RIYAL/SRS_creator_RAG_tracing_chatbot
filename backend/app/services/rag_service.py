@@ -9,7 +9,8 @@ from app.services.firebase_client import (
     save_chat_message,
     upload_file_to_storage
 )
-from app.services.vertex_ai_client import get_vertex_client
+from app.services.vertex_ai_client import get_vertex_embedding_client
+from app.services.pinecone_client import get_pinecone_client
 from app.services.llm_service import get_llm_service
 from app.models.schemas import SourceChunk, SourceDocument
 
@@ -20,7 +21,8 @@ class RAGService:
     """RAG orchestration service."""
     
     def __init__(self):
-        self.vertex_client = get_vertex_client()
+        self.embedding_client = get_vertex_embedding_client()  # Vertex AI for embeddings
+        self.vector_store = get_pinecone_client()  # Pinecone for vector storage/retrieval
         self.llm_service = get_llm_service()
         self.chunk_size = 512
         self.chunk_overlap = 100
@@ -39,7 +41,7 @@ class RAGService:
         2. Extract text and chunk it
         3. Store chunks in Cloud Storage (with chunk IDs)
         4. Generate embeddings for chunks
-        5. Store embeddings/vector index in Vertex AI Vector Search (with chunk IDs)
+        5. Store embeddings/vector index in Pinecone (with chunk IDs)
         6. Backup embeddings to Cloud Storage
         7. Save metadata to Firestore
         
@@ -87,35 +89,35 @@ class RAGService:
             
             logger.info(f"✅ Stored {len(chunks)} chunks in Cloud Storage")
             
-            # STEP 4: Generate embeddings for chunks
+            # STEP 4: Generate embeddings for chunks using Vertex AI
             chunk_texts = [chunk['text'] for chunk in chunks]
-            embeddings = self.vertex_client.create_embeddings(chunk_texts)
-            logger.info(f"✅ Generated {len(embeddings)} embeddings")
+            embeddings = self.embedding_client.create_embeddings(chunk_texts)
+            logger.info(f"✅ Generated {len(embeddings)} embeddings using Vertex AI")
             
-            # STEP 5: Prepare vector metadata with chunk IDs for Vertex AI Vector Search
+            # STEP 5: Prepare vector metadata for Pinecone
             vector_metadata = []
             for i, (chunk_id, embedding, chunk) in enumerate(zip(chunk_ids, embeddings, chunks)):
                 metadata = {
                     "user_id": user_id,
-                    "chunk_id": chunk_id,  # Key: chunk ID for retrieval
+                    "chunk_id": chunk_id,  # Used as vector ID in Pinecone
                     "project_id": project_id,
                     "kb_item_id": kb_item_id,
                     "chunk_index": i,
                     "source_file": filename,
                     "embedding_model": "text-embedding-004",
-                    # Note: chunk_text not stored in vector search, retrieved via chunk_id
+                    # Note: chunk_text not stored in vector store, retrieved via chunk_id from Storage
                 }
                 vector_metadata.append({
                     'embedding': embedding,
                     'metadata': metadata
                 })
             
-            # Insert into Vertex AI Vector Search (with chunk IDs)
-            self.vertex_client.insert_vectors(
+            # Insert into Pinecone vector store
+            self.vector_store.upsert_vectors(
                 vectors=[item['embedding'] for item in vector_metadata],
                 metadata=[item['metadata'] for item in vector_metadata]
             )
-            logger.info(f"✅ Inserted vectors into Vertex AI Vector Search")
+            logger.info(f"✅ Inserted vectors into Pinecone")
             
             # STEP 6: Backup embeddings/index to Cloud Storage
             embeddings_backup = {
@@ -194,18 +196,18 @@ class RAGService:
             session_id = str(uuid.uuid4())
         
         try:
-            # STEP 1: Embed query
-            query_embedding = self.vertex_client.create_query_embedding(query)
-            logger.info(f"✅ Embedded query")
+            # STEP 1: Embed query using Vertex AI
+            query_embedding = self.embedding_client.create_query_embedding(query)
+            logger.info(f"✅ Embedded query using Vertex AI")
             
-            # STEP 2: Search Vertex AI Vector Search → Get chunk IDs
+            # STEP 2: Search Pinecone vector store → Get chunk IDs
             filter_expression = f'user_id = "{user_id}" AND project_id = "{project_id}"'
-            search_results = self.vertex_client.search_vectors(
+            search_results = self.vector_store.search_vectors(
                 query_embedding,
                 top_k=5,
                 filter_expression=filter_expression
             )
-            logger.info(f"✅ Found {len(search_results)} similar chunks")
+            logger.info(f"✅ Found {len(search_results)} similar chunks from Pinecone")
             
             # STEP 3: Use chunk IDs to retrieve chunks from Cloud Storage
             from app.services.firebase_client import download_file_from_storage
@@ -260,13 +262,20 @@ class RAGService:
             logger.info(f"✅ Generated LLM response")
             
             # STEP 6: Format source chunks for response
+            # Create a map from chunk_id to search result for score lookup
+            result_map = {r['metadata']['chunk_id']: r for r in search_results if r.get('metadata', {}).get('chunk_id')}
+            
             source_chunks = []
             for chunk in context_chunks:
+                chunk_id = chunk['metadata'].get('chunk_id', str(uuid.uuid4()))
+                # Get score from search result if available
+                score = result_map.get(chunk_id, {}).get('score', 0.9) if chunk_id in result_map else 0.9
+                
                 source_chunks.append(SourceChunk(
-                    chunk_id=chunk['metadata'].get('chunk_id', str(uuid.uuid4())),
+                    chunk_id=chunk_id,
                     chunk_text=chunk['text'],
                     chunk_index=chunk['metadata'].get('chunk_index', 0),
-                    score=0.9,  # TODO: Get actual score from Vector Search
+                    score=float(score),  # Pinecone returns similarity score (0-1)
                     document_id=chunk['metadata'].get('kb_item_id'),
                     filename=chunk['metadata'].get('source_file')
                 ))

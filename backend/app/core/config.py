@@ -42,7 +42,7 @@ class Settings(BaseSettings):
     OPENAI_API_KEY: Optional[str] = Field(default=None, alias="OPENAI_API_KEY")
     
     # Pinecone Vector Store Configuration
-    PINECONE_API_KEY: str = Field(alias="PINECONE_API_KEY")
+    PINECONE_API_KEY: Optional[str] = Field(default=None, alias="PINECONE_API_KEY")
     PINECONE_ENVIRONMENT: str = Field(default="us-east-1", alias="PINECONE_ENVIRONMENT")
     PINECONE_INDEX_NAME: str = Field(default="srs-kb-index", alias="PINECONE_INDEX_NAME")
     

@@ -14,7 +14,7 @@ class UploadKBResponse(BaseModel):
     """Response schema for KB upload."""
     kb_item_id: str = Field(..., description="Uploaded KB item ID")
     chunks_created: int = Field(..., description="Number of chunks created")
-    index_id: str = Field(..., description="Vertex AI index ID")
+    index_id: str = Field(default="pinecone", description="Vector store name (Pinecone)")
     timestamp: datetime = Field(default_factory=datetime.now)
 
 
@@ -39,6 +39,7 @@ class QueryChatbotRequest(BaseModel):
     """Request schema for chatbot query."""
     query: str = Field(..., description="User query")
     project_id: str = Field(..., description="Project ID to search in")
+    user_id: str = Field(..., description="User ID for data isolation")
     session_id: Optional[str] = Field(None, description="Chat session ID")
 
 
